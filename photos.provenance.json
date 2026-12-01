@@ -1,0 +1,515 @@
+{
+  "about": "Provenance of every bundled photograph of event-planning-company-running-order: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/event-planning-company-running-order/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-29",
+  "originals": [
+    {
+      "master": "pexels-4992827.jpg",
+      "source": "pexels",
+      "pexelsId": 4992827,
+      "page": "https://www.pexels.com/photo/banquet-table-with-candles-and-plates-4992827/",
+      "photographer": "Rachel Claire",
+      "photographerProfile": "https://www.pexels.com/@rachel-claire/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4992827/pexels-photo-4992827.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "ae5ad9d03c065bd6e2607f3d33b3d874a17306188432ce678413e6c377aa9c8f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "long-table",
+          "crop": {
+            "left": 0,
+            "top": 520,
+            "width": 5472,
+            "height": 3128
+          },
+          "retouch": [
+            {
+              "left": 0,
+              "top": 2720,
+              "width": 1060,
+              "height": 480,
+              "blur": 10,
+              "why": "handwritten menu card (an event name was readable)"
+            },
+            {
+              "left": 4180,
+              "top": 2960,
+              "width": 1292,
+              "height": 520,
+              "blur": 10,
+              "why": "handwritten menu card"
+            },
+            {
+              "left": 820,
+              "top": 1880,
+              "width": 700,
+              "height": 240,
+              "blur": 8,
+              "why": "handwritten menu card"
+            },
+            {
+              "left": 3760,
+              "top": 1960,
+              "width": 760,
+              "height": 260,
+              "blur": 8,
+              "why": "handwritten menu card"
+            }
+          ],
+          "alt": "A long wooden banquet table at night, laid with dark plates, glasses and folded menus, lit by pillar candles down its middle."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10810999.jpg",
+      "source": "pexels",
+      "pexelsId": 10810999,
+      "page": "https://www.pexels.com/photo/table-setting-with-lighted-candles-and-flowers-10810999/",
+      "photographer": "aliona zueva",
+      "photographerProfile": "https://www.pexels.com/@aliona-zueva-42707571/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10810999/pexels-photo-10810999.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 2667,
+      "height": 4000,
+      "sha256": "71c4bbc936dc16f5a7b5cc5ad647b6051e3810df15e07d62a28c3b37a7b07295",
+      "generated": false,
+      "uses": [
+        {
+          "id": "ranunculus",
+          "crop": null,
+          "retouch": [],
+          "alt": "A candlelit wooden table with orange ranunculus in sculpted white vases, persimmons, coupes and a cake."
+        }
+      ]
+    },
+    {
+      "master": "pexels-38848753.jpg",
+      "source": "pexels",
+      "pexelsId": 38848753,
+      "page": "https://www.pexels.com/photo/elegant-candlelit-dinner-setting-in-classic-venue-38848753/",
+      "photographer": "Brunxs",
+      "photographerProfile": "https://www.pexels.com/@brunxs/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/38848753/pexels-photo-38848753.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 2786,
+      "height": 4179,
+      "sha256": "afacc0d695c0e12512f32914c4a800120ff1f15f207d56a2a0d711f0e3407983",
+      "generated": false,
+      "uses": [
+        {
+          "id": "calla-lilies",
+          "crop": null,
+          "retouch": [],
+          "alt": "White calla lilies and tea lights among wine glasses on a dinner table under the arches of a warmly lit hall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-26975888.jpg",
+      "source": "pexels",
+      "pexelsId": 26975888,
+      "page": "https://www.pexels.com/photo/wedding-reception-table-set-on-grass-field-26975888/",
+      "photographer": "Josh Withers",
+      "photographerProfile": "https://www.pexels.com/@hellojoshwithers/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/26975888/pexels-photo-26975888.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7995,
+      "height": 5333,
+      "sha256": "d57ea5f6c55c09b3f0a721e05d8916e98de3be9017ecef31174cf8a06e218090",
+      "generated": false,
+      "uses": [
+        {
+          "id": "lawn-table",
+          "crop": null,
+          "retouch": [],
+          "alt": "A long table with wooden chairs, tall candles and pale flowers set out on a lawn under strung wires, trees behind."
+        }
+      ]
+    },
+    {
+      "master": "pexels-11433914.jpg",
+      "source": "pexels",
+      "pexelsId": 11433914,
+      "page": "https://www.pexels.com/photo/chairs-and-arch-outdoors-for-wedding-ceremony-11433914/",
+      "photographer": "Alina T",
+      "photographerProfile": "https://www.pexels.com/@alinatolle/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/11433914/pexels-photo-11433914.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4496,
+      "height": 3000,
+      "sha256": "9d43e773cbdee4825b6bf8d1b6155bf352149e7c23435b6d19c954379216078b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "ceremony-chairs",
+          "crop": null,
+          "retouch": [],
+          "alt": "Rows of white folding chairs on a lawn either side of an aisle, facing a wooden arch with sunflowers under trees."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4992761.jpg",
+      "source": "pexels",
+      "pexelsId": 4992761,
+      "page": "https://www.pexels.com/photo/crop-woman-lighting-candle-while-serving-table-4992761/",
+      "photographer": "Rachel Claire",
+      "photographerProfile": "https://www.pexels.com/@rachel-claire/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4992761/pexels-photo-4992761.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3648,
+      "height": 5472,
+      "sha256": "2ca902366bf753cf133f1549d666c81265dc83b9c5d794da773e881165c6a5b6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "lighting-candle",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hand lighting a pillar candle with a long match on a dark, crowded table of silverware, blue-and-white plates and food."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5894075.jpg",
+      "source": "pexels",
+      "pexelsId": 5894075,
+      "page": "https://www.pexels.com/photo/person-arranging-a-bouquet-of-flowers-5894075/",
+      "photographer": "Anna Shvets",
+      "photographerProfile": "https://www.pexels.com/@shvetsa/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5894075/pexels-photo-5894075.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "3a953514e5068dcde4409ce318eea1342629ceb7c98053e9ddf72fa38729e94f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "bouquet",
+          "crop": null,
+          "retouch": [],
+          "alt": "Hands tying a ribbon around a bouquet of pink roses and greenery on a worn wooden table, scissors beside it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15764763.jpg",
+      "source": "pexels",
+      "pexelsId": 15764763,
+      "page": "https://www.pexels.com/photo/fabric-samples-glued-to-pages-of-notebook-15764763/",
+      "photographer": "Eugenia Remark",
+      "photographerProfile": "https://www.pexels.com/@eugenia-remark-5767088/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15764763/pexels-photo-15764763.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3024,
+      "height": 4032,
+      "sha256": "dd0c58dd1596ef536f01701108c0be3e83545a10ca544c5dff12a07cd5425ed2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "swatches",
+          "crop": null,
+          "retouch": [],
+          "alt": "An open notebook held in one hand, with swatches of velvet and linen in cream, blush and taupe glued to its pages beside handwritten notes."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4968724.jpg",
+      "source": "pexels",
+      "pexelsId": 4968724,
+      "page": "https://www.pexels.com/photo/woman-with-writing-in-a-calendar-and-beige-colour-samples-on-white-table-4968724/",
+      "photographer": "kaboompics",
+      "photographerProfile": "https://www.pexels.com/@karola-g/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4968724/pexels-photo-4968724.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6720,
+      "height": 4480,
+      "sha256": "dd058da602ffbfd207476d815981f46f6a6e6b56642425a4bffeecab03825b5e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "planner",
+          "crop": {
+            "left": 0,
+            "top": 800,
+            "width": 6720,
+            "height": 3680
+          },
+          "retouch": [],
+          "alt": "A hand writing in a spiral planner on a marble table, with beige and sand colour cards fanned beside it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-2504941.jpg",
+      "source": "pexels",
+      "pexelsId": 2504941,
+      "page": "https://www.pexels.com/photo/clear-wine-glasses-with-gold-liquid-on-white-cloth-covered-table-2504941/",
+      "photographer": "Rene Terp",
+      "photographerProfile": "https://www.pexels.com/@reneterp/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/2504941/pexels-photo-2504941.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5760,
+      "height": 3840,
+      "sha256": "bfa109d0a0f82f8c2ddf48028b89295e498232b7e9d9c334dccd8d938f0a48f9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "flutes",
+          "crop": null,
+          "retouch": [],
+          "alt": "Rows of champagne flutes filled with sparkling wine on a tray covered with a white cloth."
+        }
+      ]
+    },
+    {
+      "master": "pexels-14700148.jpg",
+      "source": "pexels",
+      "pexelsId": 14700148,
+      "page": "https://www.pexels.com/photo/silver-party-disco-ball-14700148/",
+      "photographer": "Jenny Mavimiro",
+      "photographerProfile": "https://www.pexels.com/@mavimiro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/14700148/pexels-photo-14700148.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "3692fc2b1c2d7a9dbc49c01773023953833f21b553c765085bab6e52e28f07c0",
+      "generated": false,
+      "uses": [
+        {
+          "id": "disco-ball",
+          "crop": null,
+          "retouch": [],
+          "alt": "A mirrored disco ball in a dim room, scattering small points of light across a curtain behind it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-37975399.jpg",
+      "source": "pexels",
+      "pexelsId": 37975399,
+      "page": "https://www.pexels.com/photo/elegant-indoor-event-with-dramatic-lighting-37975399/",
+      "photographer": "Luis Morales Torres",
+      "photographerProfile": "https://www.pexels.com/@moralestorres98/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/37975399/pexels-photo-37975399.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "f567e8816b00308cc5839e1fc574a0031c0c41538c93716a244276922e326c9f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "gala-stage",
+          "crop": null,
+          "retouch": [],
+          "alt": "A dinner room set with dark chairs and white flowers either side of a lit dance floor, under a draped ceiling of tiny lights and stage spotlights."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16120212.jpg",
+      "source": "pexels",
+      "pexelsId": 16120212,
+      "page": "https://www.pexels.com/photo/elegant-decor-of-wedding-reception-venue-16120212/",
+      "photographer": "Matheus Bertelli",
+      "photographerProfile": "https://www.pexels.com/@bertellifotografia/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16120212/pexels-photo-16120212.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6652,
+      "height": 4435,
+      "sha256": "8c76004b9cd5d08e0520d089b78ff8f805a20f03b064aacab6876240a12b5767",
+      "generated": false,
+      "uses": [
+        {
+          "id": "flower-installation",
+          "crop": {
+            "left": 900,
+            "top": 0,
+            "width": 5752,
+            "height": 4435
+          },
+          "retouch": [],
+          "alt": "A hanging ring of greenery and pink flowers above a mirrored table of red and pink flowers in a dark room with lit brick walls."
+        }
+      ]
+    },
+    {
+      "master": "pexels-40542416.jpg",
+      "source": "pexels",
+      "pexelsId": 40542416,
+      "page": "https://www.pexels.com/photo/elegant-dessert-buffet-with-candelabra-40542416/",
+      "photographer": "Flávio Nascimento",
+      "photographerProfile": "https://www.pexels.com/@flavionascimento/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/40542416/pexels-photo-40542416.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3375,
+      "height": 6000,
+      "sha256": "be42adf73b2a4e6be23e771999c2ae23ffafbb44ac44a36734338857a218492e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "candelabra",
+          "crop": null,
+          "retouch": [],
+          "alt": "Silver candelabras with tall white candles above a dessert table of cakes, chocolates and raspberry tarts in a dark room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4577354.jpg",
+      "source": "pexels",
+      "pexelsId": 4577354,
+      "page": "https://www.pexels.com/photo/candles-and-glasses-on-table-in-dark-room-4577354/",
+      "photographer": "Rachel Claire",
+      "photographerProfile": "https://www.pexels.com/@rachel-claire/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4577354/pexels-photo-4577354.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 2592,
+      "height": 1728,
+      "sha256": "a67bc5baa3a20e24589f77969e9396feb9e9f7a61bee572f22d106e4c44b6be6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "supper-candles",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two tall lit candles, stone vases with dried grasses, dark plates and glasses on a table against a whitewashed brick wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-12919275.jpg",
+      "source": "pexels",
+      "pexelsId": 12919275,
+      "page": "https://www.pexels.com/photo/tablewares-on-the-table-12919275/",
+      "photographer": "Rene Terp",
+      "photographerProfile": "https://www.pexels.com/@reneterp/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/12919275/pexels-photo-12919275.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "e1a55357aa0cfe86e554344eabcc4abb0229fc8b933a0b1e871d87c527ec3e2a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "round-table",
+          "crop": {
+            "left": 0,
+            "top": 400,
+            "width": 6000,
+            "height": 3600
+          },
+          "retouch": [],
+          "alt": "A round table laid with a white cloth, folded napkins, glasses and a candle with greenery, more tables set behind in a bright room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6288693.jpg",
+      "source": "pexels",
+      "pexelsId": 6288693,
+      "page": "https://www.pexels.com/photo/shallow-focus-photo-of-a-person-pouring-champagne-in-a-coupe-glass-6288693/",
+      "photographer": "cottonbro studio",
+      "photographerProfile": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6288693/pexels-photo-6288693.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3811,
+      "height": 5716,
+      "sha256": "0bcb90e44f6c42f4705bf5c41ec74145c381b0433ed5ed54a7e460f8ef328e9b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "coupe",
+          "crop": {
+            "left": 0,
+            "top": 2000,
+            "width": 3811,
+            "height": 3716
+          },
+          "retouch": [],
+          "alt": "Champagne being poured into a coupe glass on a dark wooden table, a candle glowing behind."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16105890.jpg",
+      "source": "pexels",
+      "pexelsId": 16105890,
+      "page": "https://www.pexels.com/photo/empty-wedding-venue-16105890/",
+      "photographer": "Steven Van Elk",
+      "photographerProfile": "https://www.pexels.com/@steven-van-elk-9757164/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16105890/pexels-photo-16105890.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5760,
+      "height": 3840,
+      "sha256": "61942e1d6ffc9d8e1289198728bbb18b2d87e30a2a87625b72f7228ac6eca45e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "empty-hall",
+          "crop": null,
+          "retouch": [],
+          "alt": "A tall, sunlit hall with a patterned tiled floor, globe pendant lights and rows of white chairs facing a small arch of greenery."
+        }
+      ]
+    },
+    {
+      "master": "pexels-28056041.jpg",
+      "source": "pexels",
+      "pexelsId": 28056041,
+      "page": "https://www.pexels.com/photo/the-city-of-london-at-night-with-lights-on-28056041/",
+      "photographer": "Artem Zhukov",
+      "photographerProfile": "https://www.pexels.com/@artemioz/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/28056041/pexels-photo-28056041.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7008,
+      "height": 4672,
+      "sha256": "68047e066fb8d637adb7d386e22ef77da120363aed4fa0e8f8efa9405a27700a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "london-dusk",
+          "crop": {
+            "left": 0,
+            "top": 1100,
+            "width": 7008,
+            "height": 3504
+          },
+          "retouch": [
+            {
+              "left": 3630,
+              "top": 3840,
+              "width": 150,
+              "height": 190,
+              "blur": 18,
+              "why": "an illuminated advertising screen"
+            }
+          ],
+          "alt": "London at night from above: lit streets and housing in front, the City’s towers and the Shard against a deep blue sky."
+        }
+      ]
+    }
+  ]
+}
