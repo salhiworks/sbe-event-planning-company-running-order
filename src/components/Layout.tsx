@@ -23,7 +23,7 @@ export function Wordmark({ name }: { name: string }) {
   return (
     <span className="wordmark">
       <Mark />
-      <span className="wordmark-name">{name}</span>
+      <span className={`wordmark-name${/\S{13,}/.test(name) ? ' long-word' : ''}${name.length > 24 ? ' long-name' : ''}`}>{name}</span>
     </span>
   );
 }
